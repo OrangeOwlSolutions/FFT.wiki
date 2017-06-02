@@ -11,8 +11,8 @@ The following Figure illustrates the ```fftshift``` in two dimensions.
 # The 1D ```fftshift``` in CUDA
 The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/master/FFTShift/FFTShift_1D.cu) compares ```5```different ways to perform the ```fftshift```: the first two approaches use memory movements, as in 
 
-    [1]. [cufftShift](https://github.com/marwan-abdellah/cufftShift).
-
-You can also cite these papers:
-[1] Marwan Abdellah, Salah Saleh, Ayman Eldeib and Amr Shaaraw, “High Performance Multi-dimensional (2D/3D) FFT-Shift Implementation on Graphics Processing Units (GPUs)”, Proc. 6th Cairo International Biomedical Engineering Conf., Cairo, Egypt, 2012.
-[2] CUFFTSHIFT: High Performance CUDA-accelerated FFT-Shift Library, 22nd High Performance Computing Symposium (HPC 2014), Tampa, FL, USA.
+    [1] [cufftShift](https://github.com/marwan-abdellah/cufftShift).
+    [2] Marwan Abdellah, Salah Saleh, Ayman Eldeib and Amr Shaaraw, “High Performance Multi-dimensional (2D/3D) FFT-Shift 
+        Implementation on Graphics Processing Units (GPUs)”, Proc. 6th Cairo International Biomedical Engineering Conf., 
+        Cairo, Egypt, 2012.
+    [3] CUFFTSHIFT: High Performance CUDA-accelerated FFT-Shift Library, 22nd High Performance Computing Symposium (HPC 2014), Tampa, FL, USA.
