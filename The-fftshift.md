@@ -8,4 +8,4 @@ The following Figure illustrates the ```fftshift``` in one dimension.
 The following Figure illustrates the ```fftshift``` in two dimensions.
 ![](http://3.bp.blogspot.com/-V1jgTpxSHBA/UeK1Z-eUgcI/AAAAAAAAAS4/meL_n_lNn1w/s1600/3rdresult_paint.PNG)
 
-#The 1D ```fftshift``` in CUDA
+# The 1D ```fftshift``` in CUDA
