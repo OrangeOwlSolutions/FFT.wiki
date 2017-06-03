@@ -9,7 +9,7 @@ The following Figure illustrates the ```fftshift``` in two dimensions.
 ![](http://3.bp.blogspot.com/-V1jgTpxSHBA/UeK1Z-eUgcI/AAAAAAAAAS4/meL_n_lNn1w/s1600/3rdresult_paint.PNG)
 
 # The 1D ```fftshift``` in CUDA
-The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/master/FFTShift/FFTShift_1D.cu) compares ```5```different ways to perform the ```fftshift```. The first two approaches use memory movements, as in 
+The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/master/FFTShift/FFTShift_1D.cu) compares ```5``` different ways to perform the ```fftshift```. The first two approaches use memory movements, as in 
 
     [1] https://github.com/marwan-abdellah/cufftShift.
     [2] Marwan Abdellah, Salah Saleh, Ayman Eldeib and Amr Shaaraw, “High Performance Multi-dimensional (2D/3D) FFT-Shift 
@@ -17,6 +17,8 @@ The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/mast
         Cairo, Egypt, 2012.
     [3] CUFFTSHIFT: High Performance CUDA-accelerated FFT-Shift Library, 22nd High Performance Computing Symposium (HPC 2014), Tampa, FL, USA.
 
-The other three approaches are based on a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements.
+The other three approaches are based on a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements. Indeed, the Discrete Fourier Transform (DFT) relation is given by
 
-![ddd](http://latex.codecogs.com/gif.latex?X_k=\sum_{n=0}^{N-1}x_ne^{-j2\pi\frac{nk}{N}})
+![DFT](http://latex.codecogs.com/gif.latex?X_k=\sum_{n=0}^{N-1}x_ne^{-j2\pi\frac{nk}{N}})
+
+The DFT has zero frequency at the ```k=0``` index. 
