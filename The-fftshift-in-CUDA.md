@@ -19,4 +19,4 @@ The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/mast
 
 The other three approaches are based on a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements.
 
-![X_k=\sum_{n=0}^{N-1}x_ne^{-j2\pi\frac{nk}{N}}](https://chart.googleapis.com/chart?cht=tx&chl=%5Csqrt%7Bfoo%7D)
+![ddd](http://latex.codecogs.com/gif.latex?X_k=\sum_{n=0}^{N-1}x_ne^{-j2\pi\frac{nk}{N}})
