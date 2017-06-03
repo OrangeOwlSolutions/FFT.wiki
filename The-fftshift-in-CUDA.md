@@ -17,4 +17,6 @@ The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/mast
         Cairo, Egypt, 2012.
     [3] CUFFTSHIFT: High Performance CUDA-accelerated FFT-Shift Library, 22nd High Performance Computing Symposium (HPC 2014), Tampa, FL, USA.
 
-The other three approaches are based on a chessboard multiplication.
+The other three approaches are based on a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements.
+
+![\sqrt{foo}](https://chart.googleapis.com/chart?cht=tx&chl=%5Csqrt%7Bfoo%7D)
