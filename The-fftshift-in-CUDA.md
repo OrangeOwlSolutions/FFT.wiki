@@ -19,6 +19,6 @@ The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/mast
 
 The other three approaches are based on a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements. Indeed, the Discrete Fourier Transform (DFT) relation is given by
 
-![DFT](http://www.codecogs.com/eqnedit.php?latex=X_k=\sum_{n=0}^{N-1}x_ne^{-j2\pi\frac{nk}{N}},k=0,\ldots,N-1)
+![DFT](http://latex.codecogs.com/gif.latex?X_k=\sum_{n=0}^{N-1}x_ne^{-j2\pi\frac{nk}{N}},&space;k=0,\ldots,N-1)
 
 The DFT has zero frequency at the ```k=0``` index. 
