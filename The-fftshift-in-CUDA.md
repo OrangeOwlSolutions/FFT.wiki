@@ -29,3 +29,4 @@ The DFT is a periodic sequence of period equal to ```N``` has zero frequency at 
 
 has zero frequency at the ```k=N/2``` index.
 
+It should be noticed that, in the case of an odd number of elements, to achieve the shift...non devi moltiplicare per la scacchiera..., ma per un esponenziale complesso.
