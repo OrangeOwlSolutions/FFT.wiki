@@ -79,4 +79,17 @@ Note that, again quoting the cuFFT library User's guide concerning the parameter
 
 > ```sharedPointer```: pointer to shared memory, valid only if the user has called ```cufftXtSetCallbackSharedSize()```.
 
-```callerInfo``` and ```sharedPointer``` are not used in the considered examples.
+```callerInfo``` and ```sharedPointer``` are not used in the considered example.
+
+# Performance of the ```5``` versions of the 1D CUDA ```fftshift```
+
+Testing performed on a GTX 980 card (timing in ```ms```):
+
+    N       Out-of-place memory movements   In-place memory movements   Chessboard v1   Chessboard v2   Chessboard v3                    
+            _________________________________________________________________________________________________________
+        
+    131072  0.055                           0.057                       0.052            0.182           0.050
+    524288  0.235                           0.241                       0.191            0.710           0.197
+    2097152 0.862                           0.872                       0.692            2.715           0.692
+    
+    
