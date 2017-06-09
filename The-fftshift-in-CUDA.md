@@ -52,4 +52,5 @@ Quoting the cuFFT library user's guide,
 storing data. They allow the user to do data pre- or post- processing **without additional
 kernel calls**.
 
-Kernel calls indeed have some cost, as underlined in this [post](https://stackoverflow.com/questions/27038162/how-bad-is-it-to-launch-many-small-kernels-in-cuda).
+Kernel calls indeed have a cost, as underlined in this [post](https://stackoverflow.com/questions/27038162/how-bad-is-it-to-launch-many-small-kernels-in-cuda), and avoiding them as much as possible is a recommendable programming habit.
+
