@@ -72,8 +72,11 @@ Being the _chessboard multiplication_ needed _before_ the FFT, then the callback
 Note that, again quoting the cuFFT library User's guide concerning the parameters for all of the ```__device__``` load callbacks are defined as below
 
 > ```offset```: offset of the input element from the start of output data. This is not a byte offset, rather it is the number of elements from start of data.
+
 > ```dataIn```: device pointer to the start of the input array that was passed in the ```cufftExecute``` call.
+
 > ```callerInfo```: device pointer to the optional caller specified data passed in the ```cufftXtSetCallback``` call.
+
 > ```sharedPointer```: pointer to shared memory, valid only if the user has called ```cufftXtSetCallbackSharedSize()```.
 
 ```callerInfo``` and ```sharedPointer``` are not used in the considered examples.
