@@ -92,4 +92,4 @@ Testing performed on a GTX 980 card (timing in ```ms```):
     524288  0.235                           0.241                       0.191            0.710           0.197
     2097152 0.862                           0.872                       0.692            2.715           0.692
     
-    
+As it can be see, a performance gain of about ```20/25%``` can be achieved by the _chessboard multiplication_ approach against the _memory movements_ one.
