@@ -24,7 +24,7 @@ The other three approaches are based on a multiplication of the signal by a ches
 
 ![DFT](http://latex.codecogs.com/gif.latex?X_k=\sum_{n=0}^{N-1}x_ne^{-j2\pi\frac{nk}{N}},&space;k=0,\ldots,N-1)
 
-The DFT is a periodic sequence of period equal to ```N``` has zero frequency at the ```k=0``` index. On the other side, 
+The DFT is a periodic sequence of period equal to ```N``` and has zero frequency at the ```k=0``` index. On the other side, 
 
 ![DFT_shifted](http://latex.codecogs.com/gif.latex?X_{k-N/2}=\sum_{n=0}^{N-1}(-1)^n&space;x_ne^{-j2\pi\frac{nk}{N}},&space;k=0,\ldots,N-1)
 
