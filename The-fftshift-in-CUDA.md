@@ -11,7 +11,7 @@ The following Figure illustrates the ```fftshift``` in two dimensions.
 # The 1D ```fftshift``` in CUDA
 The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/master/FFTShift/FFTShift_1D.cu) compares ```5``` different ways to perform the ```fftshift```. 
 
-### 1D CUDA ```fftshift``` using memory movements
+### 1D CUDA ```fftshift``` using _memory movements_
 The first two approaches use _memory movements_, as in 
 
     [1] https://github.com/marwan-abdellah/cufftShift.
@@ -19,6 +19,7 @@ The first two approaches use _memory movements_, as in
 
 In particular, the first of the _memory-movement_ approaches uses in-place operations, while the second exploits out-of-place operations. The only computational difference between the two is that in-place operations need a temporary variable to swap the two halves of the DFT sequence, while out-of-place operations does not.
 
+### 1D CUDA ```fftshift``` using _chessboard multiplication_
 The other three approaches are based on a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements. Indeed, the Discrete Fourier Transform (DFT) relation is given by
 
 ![DFT](http://latex.codecogs.com/gif.latex?X_k=\sum_{n=0}^{N-1}x_ne^{-j2\pi\frac{nk}{N}},&space;k=0,\ldots,N-1)
