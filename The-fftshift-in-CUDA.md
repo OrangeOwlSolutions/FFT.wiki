@@ -49,5 +49,7 @@ The _chessboard multiplication_ is performed by using cuFFT callback routines.
 Quoting the cuFFT library user's guide, 
 
 > Callback routines are user-supplied kernel routines that cuFFT will call when loading or
-storing data. They allow the user to do data pre- or post- processing without additional
-kernel calls.
+storing data. They allow the user to do data pre- or post- processing **without additional
+kernel calls**.
+
+Kernel calls indeed have some cost, as underlined in this [post](https://stackoverflow.com/questions/27038162/how-bad-is-it-to-launch-many-small-kernels-in-cuda).
