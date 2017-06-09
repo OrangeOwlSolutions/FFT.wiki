@@ -11,7 +11,7 @@ The following Figure illustrates the ```fftshift``` in two dimensions.
 # The 1D ```fftshift``` in CUDA
 The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/master/FFTShift/FFTShift_1D.cu) compares ```5``` different ways to perform the ```fftshift```. 
 
-## 1D CUDA ```fftshift``` using memory movements
+### 1D CUDA ```fftshift``` using memory movements
 The first two approaches use _memory movements_, as in 
 
     [1] https://github.com/marwan-abdellah/cufftShift.
