@@ -12,12 +12,9 @@ The following Figure illustrates the ```fftshift``` in two dimensions.
 The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/master/FFTShift/FFTShift_1D.cu) compares ```5``` different ways to perform the ```fftshift```. The first two approaches use _memory movements_, as in 
 
     [1] https://github.com/marwan-abdellah/cufftShift.
-    [2] Marwan Abdellah, Salah Saleh, Ayman Eldeib and Amr Shaaraw, “High Performance Multi-dimensional (2D/3D) FFT-Shift 
-        Implementation on Graphics Processing Units (GPUs)”, Proc. 6th Cairo International Biomedical Engineering Conf., 
-        Cairo, Egypt, 2012.
-    [3] CUFFTSHIFT: High Performance CUDA-accelerated FFT-Shift Library, 22nd High Performance Computing Symposium (HPC 2014), Tampa, FL, USA.
+    [2] M. Abdellah, S. Saleh, A Eldeib, A. Shaarawi, “High performance multi-dimensional (2D/3D) FFT-shift implementation on Graphics Processing Units (GPUs)”, _Proc. of the 6th Cairo Int. Biomed. Eng. Conf._, Cairo, Egypt, Dec. 20-21, 2012, pp. 171-174.
 
-In particular, the first of the "memory-movement" approaches uses in-place operations, while the second exploits out-of-place operations. The only computational difference between the two is that in-place operations need a temporary variable to swap the two halves of the DFT sequence, while out-of-place operations not.
+In particular, the first of the _memory-movement_ approaches uses in-place operations, while the second exploits out-of-place operations. The only computational difference between the two is that in-place operations need a temporary variable to swap the two halves of the DFT sequence, while out-of-place operations does not.
 
 The other three approaches are based on a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements. Indeed, the Discrete Fourier Transform (DFT) relation is given by
 
