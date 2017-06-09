@@ -41,3 +41,13 @@ It should be noticed that, in the case of an odd number of elements (which is ho
 ![DFT_Shifted_odd](http://latex.codecogs.com/gif.latex?X_{k-\frac{N-1}{2}}=\sum_{n=0}^{N-1}&space;e^{j2\pi&space;n&space;\frac{N-1}{2N}}&space;x_n&space;e^{-j2\pi\frac{nk}{N}}\;k=0,\ldots,N-1)
 
 Accordingly, in this case, a full multiplication by a complex exponential is needed.
+
+The _chessboard multiplication_ is performed by using cuFFT callback routines.
+
+### cuFFT callback routines
+
+Quoting the cuFFT library user's guide, 
+
+> Callback routines are user-supplied kernel routines that cuFFT will call when loading or
+storing data. They allow the user to do data pre- or post- processing without additional
+kernel calls.
