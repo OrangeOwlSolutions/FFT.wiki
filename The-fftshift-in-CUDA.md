@@ -81,7 +81,7 @@ Note that, again quoting the cuFFT library User's guide concerning the parameter
 
 ```callerInfo``` and ```sharedPointer``` are not used in the considered example.
 
-# Performance of the ```5``` versions of the 1D CUDA ```fftshift```
+### Performance of the ```5``` versions of the 1D CUDA ```fftshift```
 
 Testing performed on a GTX 980 card (timing in ```ms```):
 
