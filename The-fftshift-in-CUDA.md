@@ -28,7 +28,7 @@ The Discrete Fourier Transform (DFT) relation is given by
 
 is a periodic sequence of period equal to ```N``` and has zero frequency at the ```k=0``` index. Furthermore, 
 
-|[DFT_Shifted](http://latex.codecogs.com/gif.latex?X_{k-M}=\sum_{n=0}^{N-1}&space;e^{j2\pi&space;n&space;\frac{M}{N}}&space;x_n&space;e^{-j2\pi\frac{nk}{N}}\;k=0,\ldots,N-1)
+![DFT_Shifted](http://latex.codecogs.com/gif.latex?X_{k-M}=\sum_{n=0}^{N-1}&space;e^{j2\pi&space;n&space;\frac{M}{N}}&space;x_n&space;e^{-j2\pi\frac{nk}{N}}\;k=0,\ldots,N-1)
 
 a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements. Indeed, 
 The DFT is . On the other side, 
