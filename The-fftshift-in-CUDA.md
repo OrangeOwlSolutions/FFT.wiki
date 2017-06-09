@@ -36,6 +36,6 @@ Accordingly, if we want to move the zero frequency to ```k=N/2```, then we have 
 
 In other words, the zero frequency can be moved to the middle of the sequence through a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements. 
 
+It should be noticed that, in the case of an odd number of elements (which is however not dealt with here), ```M``` should be chosen equal to ```(N-1)/2``` so that
 
-
-It should be noticed that, in the case of an odd number of elements, to achieve the shift...non devi moltiplicare per la scacchiera..., ma per un esponenziale complesso.
+|[DFT_Shifted_odd](http://latex.codecogs.com/gif.latex?X_{k-\frac{N-1}{2}}=\sum_{n=0}^{N-1}&space;e^{j2\pi&space;n&space;\frac{N-1}{2N}}&space;x_n&space;e^{-j2\pi\frac{nk}{N}}\;k=0,\ldots,N-1)
