@@ -9,7 +9,7 @@ The following Figure illustrates the ```fftshift``` in two dimensions.
 ![](http://3.bp.blogspot.com/-V1jgTpxSHBA/UeK1Z-eUgcI/AAAAAAAAAS4/meL_n_lNn1w/s1600/3rdresult_paint.PNG)
 
 # The 1D ```fftshift``` in CUDA
-The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/master/FFTShift/FFTShift_1D.cu) compares ```5``` different ways to perform the ```fftshift```. 
+The code at [FFTShift_1D.cu](https://github.com/OrangeOwlSolutions/FFT/blob/master/FFTShift/FFTShift_1D.cu) compares ```5``` different ways to perform the ```fftshift``` in the case when the number of elements ```N``` is even.
 
 ### 1D CUDA ```fftshift``` using _memory movements_
 The first two approaches use _memory movements_, as in 
@@ -28,12 +28,16 @@ The Discrete Fourier Transform (DFT) relation is given by
 
 is a periodic sequence of period equal to ```N``` and has zero frequency at the ```k=0``` index. Furthermore, 
 
-![DFT_Shifted](http://latex.codecogs.com/gif.latex?X_{k-M}=\sum_{n=0}^{N-1}&space;e^{j2\pi&space;n&space;\frac{M}{N}}&space;x_n&space;e^{-j2\pi\frac{nk}{N}}\;k=0,\ldots,N-1)
+![DFT_Shifted1](http://latex.codecogs.com/gif.latex?X_{k-M}=\sum_{n=0}^{N-1}&space;e^{j2\pi&space;n&space;\frac{M}{N}}&space;x_n&space;e^{-j2\pi\frac{nk}{N}}\;k=0,\ldots,N-1)
+
+Accordingly, if we want to move the zero frequency to ```k=N/2```, then we have to choose ```M=N/2```, so that
+
+![DFT_shifted2](http://latex.codecogs.com/gif.latex?X_{k-N/2}=\sum_{n=0}^{N-1}(-1)^n&space;x_ne^{-j2\pi\frac{nk}{N}},&space;k=0,\ldots,N-1)
 
 a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements. Indeed, 
 The DFT is . On the other side, 
 
-![DFT_shifted](http://latex.codecogs.com/gif.latex?X_{k-N/2}=\sum_{n=0}^{N-1}(-1)^n&space;x_ne^{-j2\pi\frac{nk}{N}},&space;k=0,\ldots,N-1)
+
 
 has zero frequency at the ```k=N/2``` index.
 
