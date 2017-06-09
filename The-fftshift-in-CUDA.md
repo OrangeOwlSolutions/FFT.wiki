@@ -67,3 +67,7 @@ Notice that, quoting [the static library section of the cuFFT library User's gui
         -gencode arch=compute_60,\"code=sm_60\"\
         -gencode arch=compute_60,\"code=compute_60\"
 
+Note that, again quoting the cuFFT library User's guide concerning the ```offset``` parameter of the```__device__``` callback routines,
+
+> offset of the input element from the start of output data. This is not a byte
+offset, rather it is the number of elements from start of data.
