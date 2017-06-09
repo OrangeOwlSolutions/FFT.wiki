@@ -26,7 +26,7 @@ The Discrete Fourier Transform (DFT) relation is given by
 
 ![DFT](http://latex.codecogs.com/gif.latex?X_k=\sum_{n=0}^{N-1}x_ne^{-j2\pi\frac{nk}{N}},&space;k=0,\ldots,N-1)
 
-is a periodic sequence of period equal to ```N``` and has zero frequency at the ```k=0``` index. Furthermore, 
+The DFT is thus a periodic sequence of period equal to ```N``` and has zero frequency at the ```k=0``` index. Furthermore, 
 
 ![DFT_Shifted1](http://latex.codecogs.com/gif.latex?X_{k-M}=\sum_{n=0}^{N-1}&space;e^{j2\pi&space;n&space;\frac{M}{N}}&space;x_n&space;e^{-j2\pi\frac{nk}{N}}\;k=0,\ldots,N-1)
 
@@ -34,11 +34,8 @@ Accordingly, if we want to move the zero frequency to ```k=N/2```, then we have 
 
 ![DFT_shifted2](http://latex.codecogs.com/gif.latex?X_{k-N/2}=\sum_{n=0}^{N-1}(-1)^n&space;x_ne^{-j2\pi\frac{nk}{N}},&space;k=0,\ldots,N-1)
 
-a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements. Indeed, 
-The DFT is . On the other side, 
+In other words, the zero frequency can be moved to the middle of the sequence through a multiplication of the signal by a chessboard of ```1```s and ```-1```s in the case when the signal has an even number of elements. 
 
 
-
-has zero frequency at the ```k=N/2``` index.
 
 It should be noticed that, in the case of an odd number of elements, to achieve the shift...non devi moltiplicare per la scacchiera..., ma per un esponenziale complesso.
